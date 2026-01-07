@@ -127,6 +127,8 @@ ipython_config.py
 .env
 .env.local
 .env.*.local
+set-env.ps1
+set-env.sh
 
 # IDEs
 .vscode/
